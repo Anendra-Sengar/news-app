@@ -1,0 +1,9 @@
+<Route pathe="business" element={<News pageSize={20} news={"in"} category={"business"}/>} />
+<Route pathe="entertainment" element={<News pageSize={20} news={"in"} category={"entertainment"}/>} />
+<Route pathe="general" element={<News pageSize={20} news={"in"} category={"general"}/>} />
+<Route pathe="health" element={<News pageSize={20} news={"in"} category={"health"}/>} />
+<Route pathe="science" element={<News pageSize={20} news={"in"} category={"science"}/>} />
+<Route pathe="sports" element={<News pageSize={20} news={"in"} category={"sport"}/>} />
+<Route pathe="technology" element={<News pageSize={20} news={"in"} category={"technology"}/>} />
+
+<Route pathe="science" element={<News pageSize={20} news={"in"} category={"science"}/>} />
